@@ -28,9 +28,9 @@ When matching a machine to specific timber dimensions and production volume, it 
 ## Usage in V
 
 ```v
-import wood_bandsaw_guide
+import bandsaw
 
-for cls in wood_bandsaw_guide.workshop_saw_classes() {
+for cls in bandsaw.workshop_saw_classes() {
 	println('${cls.name}: ${cls.cut_height} (${cls.blade_width})')
 }
 ```

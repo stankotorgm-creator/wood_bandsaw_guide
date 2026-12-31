@@ -1,4 +1,4 @@
-module wood_bandsaw_guide
+module bandsaw
 
 pub struct SawClass {
 pub:
